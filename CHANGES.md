@@ -1,5 +1,8 @@
 # Change Log
 
+## 3.3.0-algolia.8
+- Configure weekly Dependabot updates for Python dependencies and GitHub Actions.
+
 ## 3.3.0-algolia.7
 - Upgrade PyJWT to 2.15.1 to address security vulnerabilities.
 
